@@ -1,0 +1,11 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "realman-rm65",
+  "displayName": "RealMan RM65 Robotics",
+  "version": "0.1.0",
+  "description": "Bring up a six-axis RealMan RM65 or RM65-B with an INSPIRE EG2-4C2 gripper, and exercise the same joint and jaw commands in MuJoCo.",
+  "suggestedPrompts": [
+    "Use the RM65 skill to run a MuJoCo smoke test with my local RM65-B URDF.",
+    "Prepare a read-only connection check for my RM65-B and EG2-4C2."
+  ]
+}

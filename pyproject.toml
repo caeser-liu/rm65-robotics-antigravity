@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rm65-robotics-antigravity"
+version = "0.1.0"
+description = "A RealMan RM65 and EG2-4C2 adapter for Google Antigravity robotics workflows"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+hardware = ["Robotic_Arm>=1.1.6,<2"]
+simulation = ["mujoco>=3.5,<5", "numpy>=1.24"]
+playground = ["numpy>=1.24", "dm-env>=1.6"]
+
+[project.scripts]
+rm65-adapter = "rm65_adapter.__main__:main"
+
+[tool.setuptools]
+package-dir = {"" = "plugins/realman-rm65/scripts"}
+
+[tool.setuptools.packages.find]
+where = ["plugins/realman-rm65/scripts"]
